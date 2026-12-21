@@ -138,19 +138,19 @@ Errors always look like this, with status `400`, `401` or `404`:
 { "message": "Validation failed.", "errors": { "title": ["This field may not be blank."] } }
 ```
 
+
 ## Screenshots
 
 ### Mobile
 
-<p>
-  <img src="docs/screenshots/mobile-login.png" alt="Mobile login" width="240" />
-  <img src="docs/screenshots/mobile-register.png" alt="Mobile register" width="240" />
-  <img src="docs/screenshots/mobile-menu.png" alt="Mobile menu" width="240" />
-</p>
-<p>
-  <img src="docs/screenshots/mobile-dashboard.png" alt="Mobile dashboard" width="240" />
-  <img src="docs/screenshots/mobile-dashboard-scrolled.png" alt="Mobile dashboard, scrolled" width="240" />
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/mobile-login.png" width="200" alt="Login" /><br />Login</td>
+    <td align="center"><img src="docs/screenshots/mobile-register.png" width="200" alt="Register" /><br />Register</td>
+    <td align="center"><img src="docs/screenshots/mobile-dashboard.png" width="200" alt="Dashboard" /><br />Dashboard</td>
+    <td align="center"><img src="docs/screenshots/mobile-menu.png" width="200" alt="Menu" /><br />Menu</td>
+  </tr>
+</table>
 ## Author
 
 YOUR NAME · https://github.com/Swapnilanuse111/taskflow

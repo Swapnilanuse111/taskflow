@@ -140,11 +140,17 @@ Errors always look like this, with status `400`, `401` or `404`:
 
 ## Screenshots
 
-| | |
-|---|---|
-| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) |
-| ![Tasks](docs/screenshots/tasks.png) | ![New task](docs/screenshots/task-form.png) |
+### Mobile
 
+<p>
+  <img src="docs/screenshots/mobile-login.png" alt="Mobile login" width="240" />
+  <img src="docs/screenshots/mobile-register.png" alt="Mobile register" width="240" />
+  <img src="docs/screenshots/mobile-menu.png" alt="Mobile menu" width="240" />
+</p>
+<p>
+  <img src="docs/screenshots/mobile-dashboard.png" alt="Mobile dashboard" width="240" />
+  <img src="docs/screenshots/mobile-dashboard-scrolled.png" alt="Mobile dashboard, scrolled" width="240" />
+</p>
 ## Author
 
 YOUR NAME · https://github.com/Swapnilanuse111/taskflow

@@ -1,0 +1,81 @@
+:root {
+  color-scheme: dark;
+
+  --brand-ink: #0b0f16;
+  --brand-night: #111722;
+  --brand-slate: #171f2c;
+  --brand-raised: #202a39;
+  --brand-border: #2a3546;
+  --brand-border-strong: #3a475c;
+  --brand-lavender: #9a8cff;
+  --brand-lavender-hover: #b2a8ff;
+  --brand-indigo: #7669dc;
+  --brand-mint: #55d6a5;
+  --brand-amber: #f0b66a;
+  --brand-sky: #8fc9ff;
+
+  --color-primary: var(--brand-lavender);
+  --color-primary-hover: var(--brand-lavender-hover);
+  --color-primary-soft: rgba(154, 140, 255, 0.13);
+  --color-primary-border: rgba(186, 176, 255, 0.25);
+  --color-bg: var(--brand-ink);
+  --color-surface: var(--brand-night);
+  --color-surface-raised: var(--brand-slate);
+  --color-surface-hover: var(--brand-raised);
+  --color-border: var(--brand-border);
+  --color-border-strong: var(--brand-border-strong);
+  --color-border-subtle: rgba(207, 216, 233, 0.08);
+  --color-text: #f0f2f7;
+  --color-text-muted: #bac4d5;
+  --color-text-dim: #aeb8c9;
+  --color-danger: #ff8291;
+  --color-danger-soft: rgba(255, 130, 145, 0.12);
+  --color-success: var(--brand-mint);
+  --color-success-soft: rgba(85, 214, 165, 0.12);
+  --color-warning: var(--brand-amber);
+  --color-warning-soft: rgba(240, 182, 106, 0.12);
+  --color-info: var(--brand-sky);
+  --color-info-soft: rgba(143, 201, 255, 0.12);
+  --color-sidebar: #0e131c;
+  --color-sidebar-text: #929caf;
+  --color-electric: var(--brand-sky);
+
+  --font: Inter, "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --font-size-xs: 0.68rem;
+  --font-size-sm: 0.76rem;
+  --font-size-base: 0.875rem;
+  --font-size-lg: 1rem;
+  --font-size-xl: 1.25rem;
+  --font-size-display: clamp(1.7rem, 2.8vw, 2.15rem);
+  --line-height-body: 1.55;
+  --line-height-heading: 1.16;
+  --weight-regular: 400;
+  --weight-medium: 550;
+  --weight-semibold: 650;
+  --weight-bold: 720;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --control-height: 40px;
+  --control-height-lg: 46px;
+  --shadow-sm: 0 8px 26px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 24px 72px rgba(0, 0, 0, 0.48);
+  --shadow-primary: 0 5px 16px rgba(118, 105, 220, 0.22);
+  --motion-fast: 140ms ease;
+  --motion-standard: 180ms ease;
+  --sidebar-width: 258px;
+}
